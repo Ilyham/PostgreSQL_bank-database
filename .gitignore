@@ -1,0 +1,35 @@
+# Резервные копии базы данных
+backup/
+*.dump
+*.backup
+*.bak
+
+# Локальные файлы разработки
+dev/
+
+# Переменные окружения и учетные данные
+.env
+.env.*
+!.env.example
+.pgpass
+
+# Настройки редакторов
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Временные файлы и логи
+*.log
+*.tmp
+*.swp
+*~
+
+# Временные файлы Microsoft Office
+~$*
+
+# Архивы
+*.zip
